@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f6f7">
+  <meta name="description" content="Learn C# by building real things. A practical, beginner-friendly course from your first line of code to your first shipped app.">
+  <title>C# Fieldnotes — Learn by making</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="C sharp Fieldnotes home">
+      <span class="wordmark-mark">C<span>#</span></span>
+      <span class="wordmark-name">fieldnotes</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#curriculum">Curriculum</a>
+      <a href="#projects">What you’ll make</a>
+      <a href="#about">About the course</a>
+    </nav>
+    <a class="header-cta" href="#curriculum">Start learning <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A hands-on C# course <span class="eyebrow-divider">/</span> No experience needed</p>
+        <h1 id="hero-title">Less tutorial.<br>More <span>you built this.</span></h1>
+        <p class="hero-description">Learn C# by making useful things, one small win at a time. Start with the basics. Finish with apps you’re proud to show someone.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#curriculum">Explore the course <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#projects"><span class="play-icon" aria-hidden="true">▶</span> See what you’ll build</a>
+        </div>
+        <div class="hero-meta">
+          <div class="learner-avatars" aria-hidden="true"><span>J</span><span>M</span><span>A</span><span>+</span></div>
+          <p><strong>Made for first-timers</strong><br><span>Go at your own pace, start anywhere.</span></p>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Example C# lesson in a code editor">
+        <div class="art-note note-top"><span class="note-pin"></span> your first program</div>
+        <div class="editor-card">
+          <div class="editor-topbar">
+            <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="editor-filename">hello_world.cs</span>
+            <span class="editor-language">C#</span>
+          </div>
+          <div class="editor-code" aria-label="C# code example">
+            <div><span class="line-number">01</span><span class="syntax-keyword">var</span> <span class="syntax-variable">you</span> = <span class="syntax-string">"future developer"</span>;</div>
+            <div><span class="line-number">02</span></div>
+            <div><span class="line-number">03</span><span class="syntax-type">Console</span>.WriteLine(</div>
+            <div><span class="line-number">04</span>  <span class="syntax-string">$"Hello, {you}!"</span>);</div>
+          </div>
+          <div class="editor-output">
+            <div class="output-label"><span class="output-status"></span> OUTPUT</div>
+            <p>Hello, future developer!<span class="output-cursor" aria-hidden="true"></span></p>
+          </div>
+        </div>
+        <div class="art-note note-bottom"><span aria-hidden="true">✳</span> tiny steps. real code.</div>
+        <span class="art-scribble" aria-hidden="true">#</span>
+      </div>
+    </section>
+
+    <section class="proof-strip" aria-label="Course highlights">
+      <p>Built around <strong>doing, not just watching</strong></p>
+      <div><span class="proof-icon">⌘</span> Build as you learn</div>
+      <div><span class="proof-icon">↗</span> Beginner-friendly</div>
+      <div><span class="proof-icon">◷</span> Learn on your time</div>
+    </section>
+
+    <section class="curriculum section-shell" id="curriculum">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow section-eyebrow">THE LEARNING PATH</p>
+          <h2>Small lessons.<br><span>Big “aha” moments.</span></h2>
+        </div>
+        <p class="section-intro">No jargon wall. No 90-minute lectures. Just a clear path from “what’s a variable?” to making C# work for you.</p>
+      </div>
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <span class="lesson-symbol symbol-blue" aria-hidden="true">{ }</span>
+          <p class="lesson-kicker">GET YOUR BEARINGS</p>
+          <h3>Speak C#</h3>
+          <p>Variables, types, and the building blocks behind every program. Start writing code on day one.</p>
+          <span class="lesson-count">6 bite-sized lessons</span>
+        </article>
+        <article class="lesson-card">
+          <span class="lesson-symbol symbol-yellow" aria-hidden="true">↻</span>
+          <p class="lesson-kicker">MAKE IT THINK</p>
+          <h3>Give it a brain</h3>
+          <p>Use decisions, loops, and methods to make your programs respond and do the heavy lifting.</p>
+          <span class="lesson-count">8 bite-sized lessons</span>
+        </article>
+        <article class="lesson-card">
+          <span class="lesson-symbol symbol-coral" aria-hidden="true">□</span>
+          <p class="lesson-kicker">BUILD SOMETHING REAL</p>
+          <h3>Make it yours</h3>
+          <p>Bring your ideas to life with object-oriented code, a little polish, and a project to call your own.</p>
+          <span class="lesson-count">6 bite-sized lessons</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="project-copy">
+        <p class="eyebrow section-eyebrow">LEARN BY MAKING</p>
+        <h2>Code you can<br><span>actually use.</span></h2>
+        <p>Every new idea gets put to work in a hands-on project. By the end, you won’t just know C#—you’ll have made something with it.</p>
+        <a class="text-link project-link" href="#about">How the course works <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="project-list">
+        <article class="project-row">
+          <span class="project-icon project-icon-blue" aria-hidden="true">☷</span>
+          <div><h3>A tiny task tracker</h3><p>Keep your day in order with a useful command-line app.</p></div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="project-row">
+          <span class="project-icon project-icon-yellow" aria-hidden="true">◉</span>
+          <div><h3>A guess-the-number game</h3><p>Put decisions and loops to work. Add a little friendly rivalry.</p></div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="project-row">
+          <span class="project-icon project-icon-coral" aria-hidden="true">✳</span>
+          <div><h3>Your own final project</h3><p>Pick an idea that matters to you. Build it, break it, make it better.</p></div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" id="about">
+      <div class="closing-mark" aria-hidden="true">C#</div>
+      <div>
+        <p class="eyebrow">YOUR EDITOR IS WAITING</p>
+        <h2>Ready to make<br>something real?</h2>
+      </div>
+      <a class="button button-light" href="#curriculum">Find your first lesson <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark footer-wordmark" href="#" aria-label="C sharp Fieldnotes home">
+      <span class="wordmark-mark">C<span>#</span></span>
+      <span class="wordmark-name">fieldnotes</span>
+    </a>
+    <p>A practical C# course for curious beginners.</p>
+    <span>Made for the joy of figuring it out.</span>
+  </footer>
+</body>
+</html>
